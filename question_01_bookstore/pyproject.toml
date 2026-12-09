@@ -1,0 +1,9 @@
+[project]
+name = "question-01-bookstore"
+version = "0.1.0"
+description = "Standalone Django solution for Assignment 4, Question 1"
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=5.2,<6",
+]
+
